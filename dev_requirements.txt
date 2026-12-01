@@ -216,7 +216,7 @@ python-dotenv==1.2.4
     # via
     #   fastmcp-slim
     #   pydantic-settings
-python-multipart==0.0.32
+python-multipart==0.0.34
     # via
     #   fastmcp-slim
     #   mcp
