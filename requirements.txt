@@ -23,7 +23,7 @@ attrs==26.1.0
     #   jsonschema
     #   jsonschema-path
     #   referencing
-authlib==1.9.10
+authlib==1.9.11
     # via fastmcp-slim
 beartype==0.23.1
     # via py-key-value-aio
