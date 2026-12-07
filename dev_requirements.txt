@@ -65,7 +65,7 @@ dnspython==2.9.2
     # via email-validator
 docstring-parser==0.18.0
     # via cyclopts
-docutils==0.23
+docutils==0.23.1
     # via rich-rst
 email-validator==2.4.0
     # via pydantic
