@@ -123,7 +123,7 @@ py-key-value-aio[filetree,memory]==0.5.0
     # via fastmcp-slim
 pycparser==3.12
     # via cffi
-pydantic[email]==2.14.1
+pydantic[email]==2.14.4
     # via
     #   fastmcp-slim
     #   mcp
