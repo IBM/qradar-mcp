@@ -49,7 +49,7 @@ qradar-mcp/
 
 ## Deployment
 
-The QRadar MCP Server can be deployed in multiple ways depending on your needs.
+The QRadar MCP Server can be deployed in multiple ways depending on your needs. **Note:**  IBM QRadar Investigation Assistant and QRadar MCP require the IBM QRadar SIEM deployment to be at version **7.5.0 UP9 or later**.
 
 ### Prerequisites
 
