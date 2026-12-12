@@ -57,7 +57,7 @@ exceptiongroup==1.3.2
     # via fastmcp-slim
 fastmcp==4.2.5
     # via qradar-mcp (pyproject.toml)
-fastmcp-slim[client,server]==4.2.5
+fastmcp-slim[client,server]==4.2.9
     # via fastmcp
 griffelib==2.4.1
     # via fastmcp-slim
