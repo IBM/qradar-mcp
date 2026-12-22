@@ -151,7 +151,7 @@ python-multipart==0.0.32
     # via
     #   fastmcp-slim
     #   mcp
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via
     #   fastmcp-slim
     #   jsonschema-path
